@@ -731,32 +731,101 @@ button:focus-visible {
 }
 
 /* =========================
-   Trade In
+   Behind the Design Popover
 ========================= */
 
-.trade-in {
-    padding-block: var(--section-spacing);
-    background-color: var(--surface-secondary);
+.cafe-info-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: 1px solid var(--cafe-accent);
+    border-radius: 50%;
+    background: var(--cafe-surface);
+    color: var(--cafe-text);
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.trade-in h2 {
-    margin-bottom: 1rem;
-    font-size: clamp(1.8rem, 3vw, 2.5rem);
+.cafe-info-button:hover {
+    background: var(--cafe-accent);
+    color: white;
 }
 
-.trade-in p:not(.eyebrow) {
-    max-width: 550px;
-    margin-bottom: 1.5rem;
+.cafe-info-button:focus-visible,
+.cafe-design-close:focus-visible {
+    outline: 3px solid var(--cafe-highlight);
+    outline-offset: 3px;
 }
 
-.trade-in-image {
-    overflow: hidden;
-    border: 1px solid var(--border);
-    border-radius: 6px;
+.cafe-design-panel {
+    position: fixed;
+    inset: 5rem 1.5rem auto auto;
+    margin: 0;
+    width: min(360px, calc(100% - 2rem));
+    padding: 1.5rem;
+    background: var(--cafe-background);
+    color: var(--cafe-text);
+    border: 1px solid var(--cafe-accent);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(53, 62, 50, 0.15);
 }
 
-.trade-in-image img {
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
+.cafe-design-panel::backdrop {
+    background: rgba(53, 62, 50, 0.15);
+}
+
+.cafe-design-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.cafe-design-header h2 {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 1.3rem;
+    color: var(--cafe-text);
+}
+
+.cafe-design-panel p {
+    margin: 0;
+    color: var(--cafe-muted);
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+.cafe-design-panel strong {
+    color: var(--cafe-text);
+}
+
+.cafe-design-close {
+    flex-shrink: 0;
+    background: none;
+    border: none;
+    color: var(--cafe-muted);
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.cafe-design-close:hover {
+    color: var(--cafe-highlight);
+}
+
+/* =========================
+   Responsive Popover
+========================= */
+
+@media (max-width: 576px) {
+    .cafe-design-panel {
+        inset: 5rem 1rem auto 1rem;
+        width: auto;
+    }
 }
