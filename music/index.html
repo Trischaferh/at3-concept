@@ -8,7 +8,16 @@
 
     <title>The Record Room | Classic Albums Reissued</title>
 
-    <!-- Theme initialisation will go here -->
+    <!-- Restore the saved theme before the page renders -->
+    <script>
+        (() => {
+            const savedTheme = document.cookie.match(/(?:^|;\s*)record-room-theme=(light|dark)/);
+
+            document.documentElement.dataset.theme = savedTheme
+                ? savedTheme[1]
+                : "dark";
+        })();
+    </script>
 
     <!-- Bootstrap 5.3 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -74,15 +83,31 @@
                             </a>
                         </li>
 
+                        <!-- Theme Toggle -->
                         <li class="nav-item">
-                            <button class="theme-toggle" type="button" aria-label="Toggle dark mode"
-                                aria-pressed="false">
-                                ◐
+                            <label class="theme-toggle" for="theme-toggle">
+                                <input type="checkbox" id="theme-toggle" class="theme-toggle-input"
+                                    aria-label="Use light theme">
+
+                                <span class="theme-toggle-track" aria-hidden="true">
+                                    <span class="theme-toggle-thumb"></span>
+                                </span>
+
+                                <span class="theme-toggle-text">Light theme</span>
+                            </label>
+                        </li>
+
+                        <!-- Behind the Design -->
+                        <li class="nav-item">
+                            <button class="css-info-button" type="button" popovertarget="css-info-panel"
+                                aria-label="About the design">
+                                !
                             </button>
                         </li>
 
+                        <!-- Site Switcher -->
                         <li class="nav-item">
-                            <button class="switcher-button" popovertarget="site-switcher-panel">
+                            <button class="switcher-button" type="button" popovertarget="site-switcher-panel">
                                 Switch Site
                             </button>
                         </li>
@@ -101,6 +126,25 @@
                     <a href="../music/index.html" aria-current="page">💿 The Record Room</a>
 
                 </nav>
+
+                <!-- Behind the Design Popover -->
+                <div id="css-info-panel" class="css-info-panel" popover>
+                    <div class="css-info-header">
+                        <h2>Behind the Design</h2>
+                        <button class="css-info-close" type="button" popovertarget="css-info-panel"
+                            popovertargetaction="hide" aria-label="Close information panel">
+                            &times;
+                        </button>
+                    </div>
+
+                    <p>
+                        The Record Room explores modern CSS features, including
+                        <strong>:has()</strong> for theme switching,
+                        <strong>clamp()</strong> for responsive typography,
+                        and scroll-driven animations that reveal content as you move
+                        down the page.
+                    </p>
+                </div>
 
             </div>
         </nav>
@@ -133,26 +177,20 @@
 
 
         <!-- Featured News -->
-
-        <!-- Featured News -->
         <section class="featured-news" id="featured-news">
             <div class="container">
 
-                <!-- Section Heading -->
                 <div class="section-heading">
                     <p class="eyebrow">From the record room</p>
                     <h2>Featured story</h2>
                 </div>
 
-                <!-- Featured Article -->
                 <article class="featured-news-card">
 
-                    <!-- Article Image -->
                     <div class="featured-news-image">
                         <img src="../images/music/featured-news.jpg" alt="Vintage vinyl records and album sleeves">
                     </div>
 
-                    <!-- Article Content -->
                     <div class="featured-news-content">
 
                         <p class="news-date">25 November 2026</p>
@@ -172,6 +210,7 @@
 
             </div>
         </section>
+
 
         <!-- New Arrivals -->
         <section class="new-arrivals" id="new-arrivals">
@@ -261,7 +300,6 @@
 
                 <div class="row g-4 upcoming-grid">
 
-
                     <!-- Creedence Clearwater Revival -->
                     <article class="col-sm-6 col-lg-4">
                         <div class="upcoming-card">
@@ -281,7 +319,6 @@
 
                         </div>
                     </article>
-
 
                     <!-- Sam Cooke -->
                     <article class="col-sm-6 col-lg-4">
@@ -304,7 +341,6 @@
                         </div>
                     </article>
 
-
                     <!-- Player -->
                     <article class="col-sm-6 col-lg-4">
                         <div class="upcoming-card">
@@ -325,7 +361,7 @@
                         </div>
                     </article>
 
-                    <div class="text-center mt-4">
+                    <div class="col-12 text-center mt-4">
                         <a href="upcoming-reissues.html" class="btn button">
                             View all upcoming reissues
                         </a>
@@ -346,6 +382,29 @@
         </div>
     </footer>
 
+
+    <!-- Theme Preference -->
+    <script>
+        (() => {
+            const themeToggle = document.querySelector("#theme-toggle");
+            const root = document.documentElement;
+
+            if (!themeToggle) return;
+
+            // Match the checkbox to the theme restored in the head.
+            themeToggle.checked = root.dataset.theme === "light";
+
+            // Save the visitor's preference when the theme changes.
+            themeToggle.addEventListener("change", () => {
+                const selectedTheme = themeToggle.checked ? "light" : "dark";
+
+                root.dataset.theme = selectedTheme;
+
+                document.cookie =
+                    `record-room-theme=${selectedTheme}; max-age=31536000; path=/; SameSite=Lax`;
+            });
+        })();
+    </script>
 
     <!-- Bootstrap JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>

@@ -5,8 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Pixel Palace | Retro Gaming</title>
+    <script>
+        (() => {
+            const savedTheme = document.cookie
+                .split('; ')
+                .find(row => row.startsWith('pixel-palace-theme='))
+                ?.split('=')[1];
 
+            if (savedTheme === 'light') {
+                document.documentElement.dataset.theme = 'light';
+            }
+        })();
+    </script>
+
+    <title>Pixel Palace</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -27,6 +39,7 @@
     <!-- =========================
          Header & Navigation
     ========================= -->
+
 
     <header class="site-header">
         <nav class="navbar navbar-expand-lg">
@@ -61,17 +74,48 @@
                         </li>
                     </ul>
 
-                    <button class="theme-toggle" type="button" aria-label="Toggle colour theme" aria-pressed="false">
-                        Toggle Theme
-                    </button>
+                    <label class="theme-toggle" for="theme-toggle">
+                        <input type="checkbox" id="theme-toggle" class="theme-toggle-input">
+                        <span class="theme-toggle-track" aria-hidden="true">
+                            <span class="theme-toggle-thumb"></span>
+                        </span>
+                        <span class="theme-toggle-text">Light theme</span>
+                    </label>
 
                 </div>
 
-                <!-- Shared site switcher -->
+                <!-- Header Actions -->
                 <button class="switcher-button" type="button" popovertarget="site-switcher-panel">
                     Switch Site
                 </button>
 
+                <button class="css-info-button" type="button" popovertarget="css-info-panel"
+                    aria-label="About the CSS features used on this site">
+                    !
+                </button>
+
+                <!-- CSS Information Popover -->
+                <div id="css-info-panel" class="css-info-panel" popover>
+                    <h2>Behind the Design</h2>
+
+                    <p>
+                        Pixel Palace explores modern CSS features including
+                        CSS Anchor Positioning, Scroll Buttons and Scroll Markers
+                        to create a carousel with native navigation and scroll snapping.
+                    </p>
+
+                    <p>
+                        The site also uses the :has() relational pseudo-class
+                        to control its light and dark themes, alongside CSS Grid,
+                        responsive layouts and other modern techniques.
+                    </p>
+
+                    <span class="css-info-caption">
+                        A STUDY IN MODERN CSS · 2026
+                    </span>
+                </div>
+
+                <!-- Shared Site Switcher -->
                 <nav id="site-switcher-panel" class="switcher-panel" popover aria-label="Explore other websites">
                     <p>Switch between experiences</p>
                     <a href="../cafe/index.html">☕ The Daily Grind</a>
