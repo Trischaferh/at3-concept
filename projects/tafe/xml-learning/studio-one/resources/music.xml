@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- <?xml-stylesheet type="text/xsl" href="./music.xsl"?> -->
+<music xmlns="https://studioone.example/music">
+    <mp3>
+        <album>Single</album>
+        <thumbnail>a-fool-such-as-i.jpg</thumbnail>
+        <artist>Slim Whitman</artist>
+        <country>USA</country>
+        <company>Imperial Records</company>
+        <song>A Fool Such as I</song>
+        <media>MP3 Download</media>
+        <price currency="AUD">6.49</price>
+        <year>1959</year>
+        <information>“A Fool Such as I” was written by Bill Trader and first recorded by Hank Snow in 1952. Slim Whitman recorded his own version in 1959, with the song later being recorded by artists such as Elvis Presley and Bob Dylan.</information>
+    </mp3>
+
+    <mp3>
+        <album>Player</album>
+        <thumbnail>baby-come-back.jpg</thumbnail>
+        <artist>Player</artist>
+        <country>USA</country>
+        <company>RSO Records</company>
+        <song>Baby Come Back</song>
+        <media>MP3 Download</media>
+        <price currency="AUD">5.49</price>
+        <year>1977</year>
+        <information>"Baby Come Back" is often regarded as a classic one-hit wonder. Its smooth production and instantly recognisable chorus helped make it the band's signature song.</information>
+    </mp3>
+
+    <mp3>
+        <album>Recycler</album>
+        <thumbnail>doubleback.jpg</thumbnail>
+        <artist>ZZ Top</artist>
+        <country>USA</country>
+        <company>Warner Bros. Records</company>
+        <song>Doubleback</song>
+        <media>MP3 Download</media>
+        <price currency="AUD">9.99</price>
+        <year>1990</year>
+        <information>"Doubleback" appeared on ZZ Top's 1990 album Recycler, but is especially memorable for its appearance on the soundtrack of Back to the Future Part III. ZZ Top themselves also appear in the film in a brief cameo.</information>
+    </mp3>
+
+    <mp3>
+        <album>Weird Al Yankovic in 3-D</album>
+        <thumbnail>eat-it.jpg</thumbnail>
+        <artist>Weird Al Yankovic</artist>
+        <country>USA</country>
+        <company>Scotti Brothers Records</company>
+        <song>Eat It</song>
+        <media>MP3 Download</media>
+        <price currency="AUD">10.99</price>
+        <year>1984</year>
+        <information>"Eat It" was a major breakthrough for "Weird Al" Yankovic, parodying Michael Jackson's hit "Beat It". Its success helped establish Yankovic as one of the most recognisable comedy musicians of the 1980s.</information>
+    </mp3>
+
+    <mp3>
+        <album>Screaming for Vengeance</album>
+        <thumbnail>electric-eye.jpg</thumbnail>
+        <artist>Judas Priest</artist>
+        <country>UK</country>
+        <company>Columbia Records</company>
+        <song>Electric Eye</song>
+        <media>MP3 Download</media>
+        <price currency="AUD">9.75</price>
+        <year>1982</year>
+        <information>"Electric Eye" is the opening track of Judas Priest's Screaming for Vengeance. Its lyrics imagine an all-seeing surveillance system watching humanity, giving the song a futuristic and sinister atmosphere.</information>
+    </mp3>
+
+    <mp3>
+        <album>Rebel Yell</album>
+        <thumbnail>eyes-without-a-face.jpg</thumbnail>
+        <artist>Billy Idol</artist>
+        <country>UK</country>
+        <company>Chrysalis Records</company>
+        <song>Eyes Without a Face</song>
+        <media>MP3 Download</media>
+        <price currency="AUD">7.49</price>
+        <year>1983</year>
+        <information>"Eyes Without a Face" revealed a much softer side of Billy Idol than his louder punk-influenced rock material. The song became one of his biggest hits and is known for its atmospheric production and haunting chorus.</information>
+    </mp3>
+
+    <mp3>
+        <album>Works Volume 1</album>
+        <thumbnail>fanfare-for-the-common-man.jpg</thumbnail>
+        <artist>Emerson, Lake &amp; Palmer</artist>
+        <country>UK</country>
+        <company>Atlantic Records</company>
+        <song>Fanfare for the Common Man</song>
+        <media>MP3 Download</media>
+        <price currency="AUD">10.75</price>
+        <year>1977</year>
+        <information>Emerson, Lake &amp; Palmer transformed Aaron Copland's famous classical composition into a powerful progressive-rock arrangement, showing how an orchestral work could be given an entirely different character through rock instrumentation.</information>
+    </mp3>
+
+    <mp3>
+        <album>Pendulum</album>
+        <thumbnail>have-you-ever-seen-the-rain.jpg</thumbnail>
+        <artist>Creedence Clearwater Revival</artist>
+        <country>USA</country>
+        <company>Fantasy Records</company>
+        <song>Have You Ever Seen the Rain?</song>
+        <media>MP3 Download</media>
+        <price currency="AUD">8.99</price>
+        <year>1970</year>
+        <information>"Have You Ever Seen the Rain?" was written by John Fogerty during a period of tension within Creedence Clearwater Revival. Its upbeat melody contrasts with the more melancholy meaning often associated with the song.</information>
+    </mp3>
+
+    <mp3>
+        <album>Picture Book</album>
+        <thumbnail>holding-back-the-years.jpg</thumbnail>
+        <artist>Simply Red</artist>
+        <country>UK</country>
+        <company>Elektra Records</company>
+        <song>Holding Back the Years</song>
+        <media>MP3 Download</media>
+        <price currency="AUD">8.49</price>
+        <year>1985</year>
+        <information>Mick Hucknall originally wrote "Holding Back the Years" when he was only 17. It eventually became Simply Red's breakthrough hit and one of the defining songs of the band's career.</information>
+    </mp3>
+
+    <mp3>
+        <album>Holy Diver</album>
+        <thumbnail>holy-diver.jpg</thumbnail>
+        <artist>Dio</artist>
+        <country>USA</country>
+        <company>Warner Bros. Records</company>
+        <song>Holy Diver</song>
+        <media>MP3 Download</media>
+        <price currency="AUD">8.99</price>
+        <year>1983</year>
+        <information>"Holy Diver" was the title track of Ronnie James Dio's debut solo album after his time with Black Sabbath. Its huge guitar riff and dramatic vocals helped make it one of Dio's best-known songs. The song's fantasy-themed music video also became closely associated with Dio's image.</information>
+    </mp3>
+
+    <mp3>
+        <album>Face Value</album>
+        <thumbnail>in-the-air-tonight.jpg</thumbnail>
+        <artist>Phil Collins</artist>
+        <country>UK</country>
+        <company>Virgin Records</company>
+        <song>In the Air Tonight</song>
+        <media>MP3 Download</media>
+        <price currency="AUD">11.99</price>
+        <year>1981</year>
+        <information>Phil Collins released "In the Air Tonight" as his first solo single in 1981. It became famous for its dark atmosphere and especially its dramatic drum break.</information>
+    </mp3>
+
+    <mp3>
+        <album>Single</album>
+        <thumbnail>live-and-let-die.jpg</thumbnail>
+        <artist>Paul McCartney &amp; Wings</artist>
+        <country>UK</country>
+        <company>Apple Records</company>
+        <song>Live and Let Die</song>
+        <media>MP3 Download</media>
+        <price currency="AUD">6.99</price>
+        <year>1973</year>
+        <information>Written for the James Bond film of the same name, "Live and Let Die" was a major departure from the traditional Bond sound. McCartney combined rock, funk and orchestral elements to create one of the most explosive and distinctive Bond themes.</information>
+    </mp3>
+
+    <mp3>
+        <album>Brothers in Arms</album>
+        <thumbnail>money-for-nothing.jpg</thumbnail>
+        <artist>Dire Straits</artist>
+        <country>UK</country>
+        <company>Vertigo Records</company>
+        <song>Money for Nothing</song>
+        <media>MP3 Download</media>
+        <price currency="AUD">10.49</price>
+        <year>1985</year>
+        <information>"Money for Nothing" became one of Dire Straits' biggest hits and is instantly recognisable for Mark Knopfler's distinctive guitar sound. Its groundbreaking computer-animated music video also became an important part of the early history of MTV.</information>
+    </mp3>
+
+    <mp3>
+        <album>Magic Monkey</album>
+        <thumbnail>monkey-magic.jpg</thumbnail>
+        <artist>Godiego</artist>
+        <country>Japan</country>
+        <company>Nippon Columbia</company>
+        <song>Monkey Magic</song>
+        <media>MP3 Download</media>
+        <price currency="AUD">11.50</price>
+        <year>1978</year>
+        <information>"Monkey Magic" was the opening theme to the Japanese television series Saiyuki, known to English-speaking audiences as Monkey. The series became especially popular in countries such as Australia and the UK, giving the song a strong nostalgic connection with audiences there.</information>
+    </mp3>
+
+    <mp3>
+        <album>Out of the Blue</album>
+        <thumbnail>mr-blue-sky.jpg</thumbnail>
+        <artist>Electric Light Orchestra</artist>
+        <country>UK</country>
+        <company>Jet Records</company>
+        <song>Mr. Blue Sky</song>
+        <media>MP3 Download</media>
+        <price currency="AUD">12.00</price>
+        <year>1977</year>
+        <information>"Mr. Blue Sky" is one of ELO's most recognisable songs, combining rock, orchestral arrangements and layered vocals. Its bright sound has also made it a popular choice for films, television, advertising and sporting events.</information>
+    </mp3>
+
+    <mp3>
+        <album>90125</album>
+        <thumbnail>owner-of-a-lonely-heart.jpg</thumbnail>
+        <artist>Yes</artist>
+        <country>UK</country>
+        <company>Atco Records</company>
+        <song>Owner of a Lonely Heart</song>
+        <media>MP3 Download</media>
+        <price currency="AUD">7.99</price>
+        <year>1983</year>
+        <information>“Owner of a Lonely Heart” marked a major change in Yes's sound, combining Trevor Rabin's guitar work with synthesizers, sampling and polished 1980s production. The song became Yes's first and only US number-one single, bringing the progressive rock band a major mainstream hit.</information>
+    </mp3>
+
+    <mp3>
+        <album>Frontiers</album>
+        <thumbnail>separate-ways-worlds-apart.jpg</thumbnail>
+        <artist>Journey</artist>
+        <country>USA</country>
+        <company>Columbia Records</company>
+        <song>Separate Ways (Worlds Apart)</song>
+        <media>MP3 Download</media>
+        <price currency="AUD">10.25</price>
+        <year>1983</year>
+        <information>"Separate Ways" is particularly famous for its instantly recognisable synthesiser opening and Steve Perry's powerful vocals. The song has also gained new generations of fans through its use in films, television and internet culture.</information>
+    </mp3>
+
+    <mp3>
+        <album>Thriller</album>
+        <thumbnail>thriller.jpg</thumbnail>
+        <artist>Michael Jackson</artist>
+        <country>USA</country>
+        <company>Epic Records</company>
+        <song>Thriller</song>
+        <media>MP3 Download</media>
+        <price currency="AUD">11.25</price>
+        <year>1982</year>
+        <information>The title track of Michael Jackson's Thriller is inseparable from its groundbreaking horror-themed music video. Featuring elaborate choreography, special effects and a werewolf transformation, the video became one of the defining pieces of 1980s pop culture.</information>
+    </mp3>
+
+    <mp3>
+        <album>Twistin' the Night Away</album>
+        <thumbnail>twistin-the-night-away.jpg</thumbnail>
+        <artist>Sam Cooke</artist>
+        <country>USA</country>
+        <company>RCA Victor</company>
+        <song>Twistin' the Night Away</song>
+        <media>MP3 Download</media>
+        <price currency="AUD">5.99</price>
+        <year>1962</year>
+        <information>Sam Cooke recorded "Twistin' the Night Away" during the height of the twist dance craze. The energetic song became one of his most recognisable recordings and captures the upbeat soul-pop sound of the early 1960s. The song later featured prominently in movies such as 1978's Animal House as well as 1987's Innerspace.</information>
+    </mp3>
+
+    <mp3>
+        <album>10cc</album>
+        <thumbnail>rubber-bullets.jpg</thumbnail>
+        <artist>10cc</artist>
+        <country>UK</country>
+        <company>UK Records</company>
+        <song>Rubber Bullets</song>
+        <media>MP3 Download</media>
+        <price currency="AUD">9.50</price>
+        <year>1973</year>
+        <information>"Rubber Bullets" was 10cc's breakthrough single and reached number one in the UK in 1973. Its playful combination of pop, rock and humour helped introduce the band's eccentric style to a much wider audience.</information>
+    </mp3>
+</music>

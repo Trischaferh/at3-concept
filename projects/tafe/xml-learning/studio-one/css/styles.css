@@ -1,0 +1,625 @@
+/* =========================
+   Overall Page
+   ========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --background: #0f172a;
+    --header: #020617;
+    --container: #111c31;
+    --surface: #1e293b;
+    --surface-hover: #29384d;
+    --text: #f8fafc;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --border-hover: #475569;
+    --accent: #60a5fa;
+    --accent-hover: #93c5fd;
+    --accent-dark: #020617;
+    --information: #94a3b8;
+    --price-high: #334155;
+    --price-hot: #d50000;
+    --price-special: #008f8c;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: var(--background);
+    color: var(--text);
+    overflow-y: scroll;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* =========================
+   Light Theme
+   ========================= */
+
+body:has(#theme-toggle:checked) {
+    --background: #f5f3ef;
+    --header: #e8e3da;
+    --container: #faf9f6;
+    --surface: #ffffff;
+    --surface-hover: #f1eee8;
+    --text: #1e293b;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --border: #d6d1c8;
+    --border-hover: #c4bfb5;
+    --accent: #3b82f6;
+    --accent-hover: #2563eb;
+    --accent-dark: #1e293b;
+    --information: #64748b;
+    --price-high: #334155;
+    --price-hot: #d50000;
+    --price-special: #008f8c;
+}
+
+
+/* =========================
+   Header
+   ========================= */
+
+.site-header {
+    background: var(--header);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    transition:
+        background-color 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.header-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.logo img {
+    display: block;
+    filter: invert(0); /* Ensure the logo is not inverted by default */
+    transition:
+        transform 0.4s ease,
+        filter 0.4s ease;
+}
+
+.logo img:hover {
+    transform: scale(1.08) rotate(-2deg);
+}
+
+body:has(#theme-toggle:checked) .logo img {
+    filter: invert(1); /* Invert the logo colors for light mode */
+}
+
+
+/* =========================
+   Navigation
+   ========================= */
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.site-nav a {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.site-nav a:hover {
+    color: var(--accent);
+}
+
+.site-nav a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+}
+
+
+/* =========================
+   Theme Toggle
+   ========================= */
+
+.theme-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text);
+    font-size: 0.9rem;
+    cursor: pointer;
+    user-select: none;
+}
+
+.theme-toggle input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.toggle-slider {
+    width: 42px; /* Size of the toggle switch */    
+    height: 22px; /* Size of the toggle switch */
+    position: relative;
+    background: var(--border);
+    border-radius: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.toggle-slider::before {
+    content: "";
+    position: absolute;
+    width: 16px; /* Size of the toggle knob */
+    height: 16px; /* Size of the toggle knob */
+    top: 3px;
+    left: 3px;
+    background: var(--text);
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+
+.theme-toggle input:checked + .toggle-slider {
+    background: var(--accent);
+}
+
+.theme-toggle input:checked + .toggle-slider::before {
+    transform: translateX(20px); /* Move the toggle knob to the right when checked */
+}
+
+.theme-toggle input:focus-visible + .toggle-slider {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+
+/* =========================
+   Main Container
+   ========================= */
+
+.container {
+    flex: 1;
+
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 50px;
+    box-sizing: border-box;
+    background: var(--container);
+}
+/* =========================
+   Introduction
+   ========================= */
+.hero {
+    position: relative;
+
+    width: 100%;
+    max-width: 1200px;
+    height: 400px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-image: url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.hero h1 {
+    position: relative;
+    z-index: 1;
+
+    margin: 0;
+    color: white;
+    font-size: 3.5rem;
+    text-shadow: 12px 12px 18px rgba(5, 5, 5, 1.7);
+}
+
+
+.intro {
+    padding-top: 40px;
+    text-align: center;
+}
+
+.intro p {
+    max-width: 1000px;
+    margin: 0 auto 10px;
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+/* =========================
+   Page Heading
+   ========================= */
+
+h1 {
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    font-weight: 700;
+    letter-spacing: -1px;
+    color: var(--text);
+}
+
+
+/* =========================
+   Reveal Music Button
+   ========================= */
+
+.reveal-button {
+    margin-top: 15px;
+    padding: 12px 24px;
+    background: var(--accent);
+    color: var(--accent-dark);
+    border: none;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.reveal-button:hover {
+    background: var(--accent-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(96, 165, 250, 0.25);
+}
+
+.reveal-button:active {
+    transform: translateY(0);
+}
+
+.reveal-button:focus-visible {
+    outline: 3px solid var(--text);
+    outline-offset: 3px;
+}
+
+
+/* =========================
+   Music Card Container
+   ========================= */
+
+.music-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+
+/* =========================
+   Individual Music Card
+   ========================= */
+
+.music-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    position: relative;
+    padding: 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+
+    animation: card-enter linear both;
+    animation-timeline: view(); /* The card will animate based on its visibility in the viewport. */
+    animation-range: entry 0% cover 30%; /* The card will animate when it enters the viewport, starting from 0% visibility to 30% visibility. */
+
+    transition:
+        background-color 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.music-card h2 {
+    margin: 5px 0 10px;
+    font-size: 1.6rem;
+    color: var(--text);
+}
+
+.music-card h3 {
+    margin: 0 0 22px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--accent);
+}
+
+.music-card:first-child {
+    animation: none;
+}
+
+.music-card:hover {
+    background: var(--surface-hover);
+    border-color: var(--border-hover);
+    box-shadow: 8px 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+/*this animation is used to create a smooth entrance effect for the music cards when they first appear in the viewport. 
+The card will fade in and move slightly upwards while also scaling up and rotating slightly on the X-axis, giving a 
+dynamic and engaging visual effect.*/
+
+@keyframes card-enter {
+    from {
+        opacity: 0;
+        transform: translateY(60px) scale(0.94) rotateX(8deg);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1) rotateX(0);
+    }
+}
+
+/* =========================
+   Album / Music Image
+   ========================= */
+
+.music-image {
+    position: relative;
+    overflow: visible;
+    flex-shrink: 0;
+}
+
+.music-image::after {
+    content: "";
+    position: absolute;
+    width: 75%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 1px solid #111827;
+    background:
+        radial-gradient(
+            circle at center, /* Create a circular gradient to simulate the appearance of a CD */
+            #111827 0 5%,
+            #94a3b8 5.5% 8%,
+            #d9d9d9 8.5% 100%
+        );
+    right: -4%;
+    top: 12%;
+    z-index: 0;
+    transition: right 0.4s ease;
+}
+
+.music-card:hover .music-image::after {
+    right: -10%; /* Move the "CD" further to the right on hover for a dynamic effect */
+}
+
+.music-image img {
+    position: relative;
+    z-index: 1;
+    border: 1px solid var(--border);
+}
+
+.music-info {
+    padding-left: 30px;
+}
+
+/* =========================
+   Music Information
+   ========================= */
+
+.music-info {
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* =========================
+   Card Header
+   ========================= */
+
+.info-header h2 {
+    margin: 0 0 18px;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--text);
+    letter-spacing: -0.3px;
+}
+
+/* =========================
+   Price Tags
+   ========================= */ 
+
+.price-high,
+.price-hot,
+.price-special {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-weight: 700;
+}
+
+.price-high {
+    background: var(--price-high);
+    color: #ffffff;
+}
+
+.price-hot {
+    background: var(--price-hot);
+    color: #ffffff;
+}
+
+.price-special {
+    background: var(--price-special);
+    color: #ffffff;
+}
+
+
+/* =========================
+   Information Columns
+   ========================= */
+
+.info-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+}
+
+
+/* =========================
+   Song Details
+   ========================= */
+
+.info-columns p {
+    margin: 10px 0;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+
+/* =========================
+   Song Information
+   ========================= */
+
+.information {
+    margin-top: 20px;
+}
+
+.information p {
+    margin: 0;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--information);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* =========================
+   Labels
+   ========================= */
+
+.music-card p strong {
+    color: var(--text);
+}
+
+.theme-label::before {
+    content: "Dark mode";
+}
+
+body:has(#theme-toggle:checked) .theme-label::before {
+    content: "Light mode";
+}
+
+
+/* =========================
+   Footer
+   ========================= */
+
+.site-footer {
+    /* margin-top: auto; */
+    background: var(--header);
+    border-top: 1px solid var(--border);
+    transition:
+        background-color 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 25px 20px;
+    display: flex;
+    justify-content: space-between;
+    box-sizing: border-box;
+    color: var(--text-muted);
+    font-size: 0.9em;
+}
+
+
+/* =========================
+   Mobile Layout
+   ========================= */
+
+@media (max-width: 700px) {
+
+    .container {
+        padding: 25px 15px;
+    }
+
+    .header-inner {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .site-nav {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .music-card {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .music-image {
+        flex: none;
+    }
+
+    .music-image img {
+        width: 100%;
+    }
+
+    .info-columns {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+
+
+/* =========================
+   Reduced Motion
+   ========================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto;
+        transition-duration: 0.01ms;
+        animation-duration: 0.01ms;
+        animation-iteration-count: 1;
+    }
+}

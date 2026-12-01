@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<xs:schema
+    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    targetNamespace="https://studioone.example/music"
+    xmlns="https://studioone.example/music"
+    elementFormDefault="qualified"
+    attributeFormDefault="unqualified">
+
+    <xs:element name="music">
+        <xs:complexType>
+            <xs:sequence>
+
+                <xs:element name="mp3" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+
+                            <xs:element name="album" type="xs:string" />
+                            <xs:element name="thumbnail" type="xs:string" />
+                            <xs:element name="artist" type="xs:string" />
+                            <xs:element name="country" type="xs:string" />
+                            <xs:element name="company" type="xs:string" />
+                            <xs:element name="song" type="xs:string" />
+                            <xs:element name="media" type="xs:string" />
+
+                            <xs:element name="price">
+                                <xs:complexType>
+                                    <xs:simpleContent>
+                                        <xs:extension base="xs:decimal">
+                                            <xs:attribute
+                                                name="currency"
+                                                type="xs:string"
+                                                use="required" />
+                                        </xs:extension>
+                                    </xs:simpleContent>
+                                </xs:complexType>
+                            </xs:element>
+
+                            <xs:element name="year" type="xs:unsignedShort" />
+
+                            <xs:element
+                                name="information"
+                                type="xs:string" />
+
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>
