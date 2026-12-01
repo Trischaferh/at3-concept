@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Welcome to George's Garden - Your source for beautiful plants and garden products.">
+    <meta name="keywords" content="gardening, plants, garden products, flowers, George's Garden">
+    <meta property="og:title" content="George's Garden">
+    <meta property="og:description" content="Welcome to George's Garden - Your source for beautiful plants and garden products.">
+    <title>George's Garden</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1 class="site-title">
+                <a href="index.html">
+                    <img src="img/site-title.png" alt="George's Garden">
+                    <span class="visually-hidden">George's Garden</span>
+                </a>
+            </h1>
+        </div>
+    </header>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-sm navbar-dark">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container my-4 flex-grow-1">
+
+        <!-- Carousel -->
+        <div class="row">
+            <div class="col-12">
+                <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img class="d-block w-100" src="img/potatos-promo.png" alt="A promotional image advertising Potatos">
+                        </div>
+                        <div class="carousel-item">
+                            <img class="d-block w-100" src="img/bulbs-promo.png" alt="A promotional image advertising Dafodil bulbs">
+                        </div>
+                        <div class="carousel-item">
+                            <img class="d-block w-100" src="img/hedge-promo.png" alt="A promotional image advertising hedging plants">
+                        </div>
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Promo Cards -->
+        <div class="row mt-4">
+
+            <!-- Card 1 -->
+            <div class="col-12 col-md-6 mb-3">
+                <div class="card promo-card text-white">
+                    <img src="img/patio-promo.png" class="card-img" alt="An image avertising Patio citrus">
+                    <div class="card-img-overlay promo-overlay right">
+                        <a href="#" class="btn btn-light">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-12 col-md-6 mb-3">
+                <div class="card promo-card text-white">
+                    <img src="img/colourful-promo.png" class="card-img" alt="An image avertising colourful plants">
+                    <div class="card-img-overlay promo-overlay left">
+                        <a href="#" class="btn btn-light">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+        <h2>Popular Items</h2>
+
+        <div class="row mt-4">
+
+            <div class="col-6 col-md-3 mb-4">
+                <div class="card product-card h-100">
+                    <img src="img/purple-garlic-bulb.png" class="card-img-top" alt="A pack of 2 purple garlic bulbs">
+                    <div class="card-body">
+                        <h6 class="card-title">Garlic (Purple) Bulbs</h6>
+                        <p class="price">$7.98</p>
+                        <a href="#" class="btn btn-sm btn-success">Add to cart</a>
+                        <a href="#" class="btn btn-sm btn-success">Go to Item</a>                        
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3 mb-4">
+                <div class="card product-card h-100">
+                    <img src="img/vinca.png" class="card-img-top" alt="A vinca plant with pink flowers">
+                    <div class="card-body">
+                        <h6 class="card-title">Vinca White</h6>
+                        <p class="price">$6.98</p>
+                        <a href="#" class="btn btn-sm btn-success">Add to cart</a>
+                        <a href="#" class="btn btn-sm btn-success">Go to Item</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3 mb-4">
+                <div class="card product-card h-100">
+                    <img src="img/osmocote-premium-potting-mix.png" class="card-img-top" alt="Bag of Osmocote Premium Potting Mix">
+                    <div class="card-body">
+                        <h6 class="card-title">Osmocote Potting Mix</h6>
+                        <p class="price">$5.98</p>
+                        <a href="#" class="btn btn-sm btn-success">Add to cart</a>
+                        <a href="#" class="btn btn-sm btn-success">Go to Item</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3 mb-4">
+                <div class="card product-card h-100">
+                    <img src="img/frangipani.png" class="card-img-top" alt="Frangipani plant in black pot">
+                    <div class="card-body">
+                        <h6 class="card-title">Frangipani</h6>
+                        <p class="price">$15.99</p>
+                        <a href="#" class="btn btn-sm btn-success">Add to cart</a>
+                        <a href="#" class="btn btn-sm btn-success">Go to Item</a>
+                    </div>
+                </div>
+            </div>            
+
+        </div>        
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="py-4">
+        <div class="container">
+            <div class="row text-center text-md-start align-items-center">
+
+                <!-- Left -->
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <p class="mb-2">George's Garden © 2026</p>
+
+                    <!-- Icons -->
+                    <div class="d-flex justify-content-center justify-content-md-start gap-3">
+                        <a href="#"><img src="img/facebook.png" width="30" alt="Facebook Icon"></a>
+                        <a href="#"><img src="img/twitter-x.png" width="30" alt="X Icon"></a>
+                        <a href="#"><img src="img/instagram.png" width="30" alt="Instagram Icon"></a>
+                    </div>
+                </div>
+
+                <!-- Right -->
+                <div class="col-md-8 text-md-end">
+                    <div class="d-flex flex-wrap justify-content-center justify-content-md-end gap-2">
+                        <a href="index.html">Home</a>|
+                        <a href="gallery.html">Gallery</a>| 
+                        <a href="products.html">Products</a>| 
+                        <a href="about.html">About</a>| 
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+    <!-- Bootstrap JS -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
