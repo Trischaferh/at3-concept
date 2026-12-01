@@ -1,0 +1,37 @@
+// ------------ GLOBAL / SPACING ------------
+$space: 1em;
+
+// ------------ COLORS ------------
+$bg-light: #e2ece4;
+
+$green-lightest: #eef7f0; // Used for plant table
+$green-lighter: #d7eadb; // Used for plant table
+$green-light: #bfdbc4; // Used for Footer and Nav gradient
+$green-darker: #9ab19e; // Used for Footer and Nav gradient
+$green-darkest: #5d6b5f; // Used for plant table header
+
+$blue-light: #d5e1ea;  // Used for Aside and Sidebar gradient
+$blue-darker: #becad3;  // Used for Aside and Sidebar gradient
+$blue-darkest: #6f7e8a;
+
+// ------------ TYPOGRAPHY ------------
+$heading-font: 'Bebas Neue', sans-serif; // Used for site title
+
+// ------------ BORDER / RADIUS ------------
+$border-radius-small: 0.5em;
+$border-radius-medium: 1em;
+$border-radius-large: 2em;
+
+// ------------ SHADOWS ------------
+$shadow-light: 0 1px 4px rgba(0, 0, 0, 0.12);
+$shadow-medium: 0 2px 10px rgba(0, 0, 0, 0.15);
+$shadow-heavy: 0 6px 20px rgba(0, 0, 0, 0.25);
+
+// ------------ TEXT SHADOWS ------------
+$text-shadow-soft: 1px 1px 3px rgba(0, 0, 0, 0.25);
+$text-shadow-strong: 3px 3px 6px rgba(0, 0, 0, 0.35); // Used to apply a shadow to the site title
+$text-shadow-glow: 0 0 8px rgba(255, 255, 255, 0.8);
+$text-shadow-emboss: 
+  -1px -1px 0 rgba(255, 255, 255, 0.6),
+   1px 1px 0 rgba(0, 0, 0, 0.4);
+$text-shadow-color-pop: 2px 2px 4px rgba(0, 128, 0, 0.5);

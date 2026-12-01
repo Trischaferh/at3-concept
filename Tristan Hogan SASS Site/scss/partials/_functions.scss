@@ -1,0 +1,7 @@
+@use 'variables' as theme;
+
+// Function to scale base spacing value, 1 = 1em
+
+@function space($multiplier: 1) {
+  @return theme.$space * $multiplier;
+}

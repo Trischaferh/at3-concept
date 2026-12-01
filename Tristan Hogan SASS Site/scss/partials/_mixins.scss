@@ -1,0 +1,28 @@
+@use 'variables' as theme;
+
+// Mixin for consistent button styling with customizable colours and radius
+
+@mixin button($bg, $hover, $radius: theme.$border-radius-medium) {
+  background: $bg;
+  color: white;
+  border: none;
+  border-radius: $radius;
+  box-shadow: theme.$shadow-medium;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: $hover;
+    box-shadow: theme.$shadow-heavy;
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
+}
+
+// Mixin to apply a border radius
+
+@mixin rounded($radius) {
+  border-radius: $radius;
+}

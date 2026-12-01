@@ -1,0 +1,54 @@
+@use 'variables' as theme;
+@use 'functions' as function;
+
+// Shared card styles including image, caption, and hover interactions
+
+%card-style {
+    background-color: theme.$green-lightest;
+    border-radius: theme.$border-radius-medium;
+    box-shadow: theme.$shadow-light;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover {
+        transform: translateY(-5px) scale(1.02);
+        box-shadow: theme.$shadow-heavy;
+    }
+
+    .gallery-image {
+        width: 100%;
+        display: block;
+        border-bottom: 1px solid theme.$green-lighter;
+        border-radius: theme.$border-radius-medium theme.$border-radius-medium 0 0;
+        transition: filter 0.3s ease;
+
+        &:hover {
+            filter: saturate(110%) contrast(110%);
+        }
+    }
+
+    figcaption {
+        padding: function.space(0.5);
+        text-align: center;
+        background-color: theme.$green-lighter;
+
+        span {
+            display: block;
+            font-size: 1.1em;
+            text-shadow: theme.$text-shadow-soft;
+            margin-bottom: 0.25em;
+        }
+
+        .image-credit {
+            font-size: 0.8em;
+
+            a {
+                text-decoration: underline;
+
+                &:hover {
+                    text-decoration: none;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,298 @@
+
+// ------------ 01. TOGGLES ------------
+$use-serif: false !default; // set to false if you want sans-serif font
+
+// ------------ 02. PARTIALS ------------
+
+@use 'partials/variables' as theme;
+@use 'partials/mixins' as mix;
+@use 'partials/functions' as function;
+@use 'partials/placeholders';
+@use 'partials/utils';
+
+
+// ------------ 03. FONTS ------------
+
+@font-face {
+    font-family: 'Bebas Neue';
+    src: url('../fonts/BebasNeue-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal; 
+}
+
+// ------------ 04. BODY STYLING ------------
+
+body { 
+    margin: 0;
+    min-height: 100vh;
+    background-color: theme.$bg-light;
+    background-image: url(../images/bg.png);
+
+    @if $use-serif {
+        font-family: "Georgia", serif;
+    } @else {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+}
+
+// ------------ 05. IMAGE STYLING ------------
+
+.shadowed-image {
+    display: flex;
+    justify-content: center;
+    border-radius:15em;
+    box-shadow: theme.$shadow-heavy;
+}
+
+// ------------ 06. FORM STYLING ------------
+
+.contact-form {
+    padding: 0 function.space(2);
+    max-width: 500px;
+
+    h2 {
+        text-align: center;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 0.5em;
+        font-weight: bold;
+        
+    }
+
+    input, textarea {
+        width: 95%;
+        padding: function.space(0.5);
+        margin-bottom: function.space(1);
+        border-radius: theme.$border-radius-small;
+        box-shadow: theme.$shadow-light;
+        font-size: 1rem;
+
+        &:focus {
+            outline: none;
+            border-color: theme.$blue-darkest;
+            box-shadow: 0 0 0 3px rgba(154, 177, 158, 0.3);
+        }
+    }
+
+    button {
+        display: block;
+        width: 100%;
+        font-family: inherit;
+        padding: function.space(0.66);
+        font-size: 1.1rem;
+
+        @include mix.button(
+            theme.$blue-darkest, //bg color
+            theme.$green-darkest //hover color
+        );
+    }
+}
+
+// ------------ 02. WRAPPER STYLING ------------
+.wrapper {
+    background-color: rgba(255, 255, 255, 0.526);
+    max-width: 1080px;
+    min-height: 100vh;
+    margin: 0 auto;
+    display: grid;
+    gap: 0; 
+
+    grid-template-areas:
+    "header"
+    "nav"
+    "main"
+    "aside"
+    "footer";
+
+    grid-template-rows: 125px 50px 1fr auto auto;
+    grid-template-columns: 1fr;
+}
+
+// ------------ 03. HEADER STYLING ------------
+
+.header {
+    grid-area: header;
+    background-image: url(../images/header.jpg);
+    color: theme.$bg-light;
+    text-shadow: theme.$text-shadow-strong;
+    font-size: larger;
+    padding: function.space(1);
+    display: flex;
+    align-items: center;  
+    justify-content: flex-start;  
+
+    h1 a {
+        font-family: theme.$heading-font;
+        font-size: 4rem;
+        display: inline-block;
+        text-decoration: none;
+        color: inherit;
+        transition: transform 0.2s ease;
+    }
+
+    h1 a:hover {
+        transform: rotate(-1deg); 
+    }
+}
+
+// ------------ 04. NAV STYLING ------------
+.nav {
+    grid-area: nav;
+    background: linear-gradient(to right, theme.$green-light, theme.$green-darker);
+    display: flex;
+    gap: function.space(3.75);
+    align-items: center;
+    padding: 1em;
+
+    a {
+        text-decoration: none;
+        transition: 0.4s;
+        position: relative;
+        color: black;
+
+        &::before {
+            content: "";
+            position: absolute;
+            width: 0;
+            height: 4px;
+            background-color: #526155;
+            bottom: -0.2em;
+            left: 0;
+            transition: width 0.4s;
+        }
+
+        &:hover::before {
+            width: 100%;
+        }
+    }
+}
+
+// ------------ 05. MAIN STYLING ------------
+.main {
+    grid-area: main;
+    padding: function.space(1);
+}
+
+// ------------ 06. ASIDE STYLING ------------
+.aside {
+    grid-area: aside;
+    background: linear-gradient(to bottom, theme.$blue-light, theme.$blue-darker);
+    padding: 0 1em 1em 1em;
+    margin: 1em;
+    border-radius: theme.$border-radius-medium;
+
+    img {
+        display: block;
+        margin: 0 auto;
+        border-radius: theme.$border-radius-small;
+        box-shadow: theme.$shadow-heavy;
+    }
+}
+
+#plant-of-the-day h2 {
+    text-align: center;
+}
+
+// ------------ 07. SIDEBAR STYLING ------------
+.sidebar {
+    grid-area: sidebar;
+    background: linear-gradient(to bottom, theme.$blue-light, theme.$blue-darker);
+}
+
+// ------------ 08. TABLE STYLING ------------
+
+.plant-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+
+    caption {
+        font-size: 1.5rem;
+        font-weight: bold;
+        margin-bottom: 10px;
+        color: theme.$green-darkest;
+    }
+
+    thead {
+        background-color: theme.$green-darker;
+        color: white;
+
+        th {
+            padding: 10px;
+            text-align: left;
+        }
+    }
+
+    tbody {
+        tr {
+            background-color: theme.$green-lightest;
+
+            &:nth-child(even) {
+                background-color: theme.$green-lighter;
+            }
+
+            &:hover {
+                background-color: theme.$green-light;
+            }
+        }
+
+        td {
+            padding: 10px;
+            border: 1px solid theme.$green-lighter;
+            color: black;
+        }
+
+        a {
+            color: black;
+            text-decoration: none;
+        }
+    }
+}
+
+// ------------ 09. GALLERY STYLING ------------
+
+#gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: function.space(1);
+    padding: function.space(1);
+}
+
+.gallery-item {
+    @extend %card-style;
+}
+
+// ------------ 10. FOOTER STYLING ------------
+
+.footer {
+  grid-area: footer;
+  display: flex;
+  justify-content: center;
+  grid-template-columns: 1fr 1fr;
+  background: linear-gradient(to right, theme.$green-light, theme.$green-darker);
+  padding: function.space(1)
+}
+
+// ------------ 11. MEDIA QUERIES ------------
+
+@media (min-width: 550px) {
+    .wrapper.has-aside {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+        "header header"
+        "nav nav"
+        "main aside"
+        "footer footer";
+    }
+
+    .wrapper.has-sidebar {
+        grid-template-columns: 2fr 1fr;
+        grid-template-areas:
+        "header header"
+        "nav nav"
+        "main aside"
+        "footer footer";
+    }
+}

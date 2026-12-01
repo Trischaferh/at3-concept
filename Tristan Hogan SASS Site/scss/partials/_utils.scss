@@ -1,0 +1,24 @@
+@use 'variables' as theme;
+@use 'functions' as function;
+
+// An @each loop to create border classes with different colours and styles
+
+$border-colors: (
+  "green": theme.$green-darkest,
+  "blue": theme.$blue-darker,
+  "light": theme.$green-light,
+  "none": null
+);
+
+@each $name, $value in $border-colors {
+  .border-#{$name} {
+    @if $value == null {
+      border: none;
+      padding: 0;
+    } @else {
+      border: 4px solid $value;
+      border-radius: theme.$border-radius-small;
+      padding: function.space(0.5);
+    }
+  }
+}
