@@ -1,50 +1,79 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern CSS | Website Experiments</title>
 
-    <title>Modern CSS | Three Business Experiments</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-    <link rel="stylesheet" href="css/global.css">
-</head>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Georgia&display=swap"
+      rel="stylesheet"
+    />
 
-<body>
+    <!-- Global Styles -->
+    <link rel="stylesheet" href="css/global.css" />
+  </head>
 
+  <body>
     <main class="project-home">
-        <header>
-            <p class="eyebrow">A modern CSS experiment</p>
-            <h1>Three businesses.<br>Three different worlds.</h1>
-            <p>
-                Exploring the capabilities of modern CSS
-                through three independent website designs.
+      <header class="page-header">
+        <p class="eyebrow">Modern CSS experimentation <span> / 2026</span></p>
+
+        <h1>Three websites.<br />One CSS playground.</h1>
+
+        <p class="intro">
+          The following three single-page websites were created to experiment
+          with modern CSS features, exploring how they can shape layout, styling
+          and interactivity with minimal reliance on JavaScript.
+        </p>
+      </header>
+
+      <section class="project-links" aria-label="Explore the websites">
+        <!-- The Record Room -->
+        <a href="the-record-room/index.html" class="project-card record-room">
+          <div class="project-content">
+            <p class="project-category">01 / Music & culture</p>
+            <h2>The Record Room</h2>
+            <p class="project-description">
+              An independent music store celebrating records, reissues and music
+              across generations.
             </p>
-        </header>
+          </div>
+        </a>
 
-        <section class="project-links" aria-label="Explore the websites">
+        <!-- The Daily Grind -->
+        <a href="the-daily-grind/index.html" class="project-card daily-grind">
+          <div class="project-content">
+            <p class="project-category">02 / Food & drink</p>
+            <h2>The Daily Grind</h2>
+            <p class="project-description">
+              A neighbourhood café with a warm, relaxed identity and a focus on
+              good coffee.
+            </p>
+          </div>
+        </a>
 
-            <article>
-                <h2>The Record Room</h2>
-                <p>Independent music and CD store.</p>
-                <a href="music/index.html">Visit music store</a>
-            </article>
+        <!-- Pixel Palace -->
+        <a href="pixel-palace/index.html" class="project-card pixel-palace">
+          <div class="project-content">
+            <p class="project-category">03 / Gaming & nostalgia</p>
+            <h2>Pixel Palace</h2>
+            <p class="project-description">
+              A retro gaming store exploring the nostalgia of classic consoles
+              and collectibles.
+            </p>
+          </div>
+        </a>
+      </section>
 
-            <article>
-                <h2>The Daily Grind</h2>
-                <p>Your neighbourhood coffee shop.</p>
-                <a href="cafe/index.html">Visit café</a>
-            </article>
-
-            <article>
-                <h2>Pixel Palace</h2>
-                <p>Retro games and collectibles.</p>
-                <a href="gaming/index.html">Visit gaming store</a>
-            </article>
-
-        </section>
+      <footer class="page-footer">
+        <p>Modern CSS experimentation <span>·</span> 2026</p>
+      </footer>
     </main>
-
-</body>
-
+  </body>
 </html>

@@ -1,91 +1,270 @@
-
 /* =========================
    Global Variables
 ========================= */
 
 :root {
-    --project-font: Arial, Helvetica, sans-serif;
-}
+  --project-font: "DM Sans", sans-serif;
+  --heading-font: "Space Grotesk", sans-serif;
 
+  --background: #111210;
+  --surface: #1c1d19;
+  --text-primary: #f4f2eb;
+  --text-secondary: #aaa99f;
+}
 
 /* =========================
    Base Styles
 ========================= */
 
+* {
+  box-sizing: border-box;
+}
+
 html {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text-primary);
+  font-family: var(--project-font);
 }
 
 img {
-    display: block;
-    max-width: 100%;
+  display: block;
+  max-width: 100%;
 }
 
+a {
+  color: inherit;
+}
 
 /* =========================
    Project Landing Page
 ========================= */
 
 .project-home {
-    width: min(1100px, calc(100% - 3rem));
-    margin: 5rem auto;
+  width: min(1100px, calc(100% - 3rem));
+  margin: 5rem auto 2rem;
 }
 
-.project-home header {
-    max-width: 650px;
-    margin-bottom: 3rem;
-}
-
-.project-home h1 {
-    font-size: clamp(2.5rem, 6vw, 5rem);
-    line-height: 1.05;
-    margin-block: 1rem;
+.page-header {
+  max-width: 720px;
+  margin-bottom: 3rem;
 }
 
 .eyebrow {
-    text-transform: uppercase;
-    letter-spacing: 0.15em;
-    font-size: 0.8rem;
-    font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #a8c17a;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.8rem;
+  font-weight: 700;
 }
+
+.eyebrow span {
+  color: #77796e;
+}
+
+.project-home h1 {
+  margin: 0 0 1.5rem;
+  font-family: var(--heading-font);
+  font-size: clamp(2.8rem, 7vw, 5.5rem);
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: -0.055em;
+}
+
+.intro {
+  max-width: 650px;
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+/* =========================
+   Project Feature Panels
+========================= */
 
 .project-links {
-    display: grid;
-    grid-template-columns: repeat(
-        auto-fit,
-        minmax(min(100%, 250px), 1fr)
-    );
-    gap: 1.5rem;
+  display: grid;
+  gap: 1.25rem;
 }
 
-.project-links article {
-    padding: 2rem;
-    border: 1px solid #ccc;
-    border-radius: 0.75rem;
+.project-card {
+  position: relative;
+  min-height: 230px;
+  display: flex;
+  align-items: center;
+  padding: 2.5rem;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0.75rem;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  text-decoration: none;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease;
 }
 
-.project-links article h2 {
-    margin-bottom: 0.75rem;
+.project-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(255, 255, 255, 0.3);
 }
 
-.project-links article a {
-    display: inline-block;
-    margin-top: 1.5rem;
-    font-weight: 700;
+.project-content {
+  position: relative;
+  z-index: 1;
+  max-width: 480px;
 }
 
+.project-category {
+  margin: 0 0 1rem;
+  font-family: var(--project-font);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+
+.project-card h2 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.project-description {
+  max-width: 400px;
+  margin: 0;
+  font-family: var(--project-font);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  opacity: 0.85;
+}
+
+/* =========================
+   Individual Project Backgrounds
+========================= */
+
+.record-room {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(12, 17, 25, 0.97) 0%,
+      rgba(12, 17, 25, 0.8) 42%,
+      rgba(12, 17, 25, 0.15) 100%
+    ),
+    url("../images/the-record-room.jpg");
+}
+
+.record-room h2 {
+  font-family: "Inter", sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.045em;
+}
+
+.daily-grind {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(42, 48, 34, 0.97) 0%,
+      rgba(42, 48, 34, 0.8) 42%,
+      rgba(42, 48, 34, 0.15) 100%
+    ),
+    url("../images/the-daily-grind.jpg");
+}
+
+.daily-grind h2 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.035em;
+}
+
+.pixel-palace {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(32, 23, 48, 0.97) 0%,
+      rgba(32, 23, 48, 0.8) 42%,
+      rgba(32, 23, 48, 0.15) 100%
+    ),
+    url("../images/pixel-palace.jpg");
+}
+
+.pixel-palace h2 {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+/* =========================
+   Footer
+========================= */
+
+.page-footer {
+  margin-top: 3rem;
+  padding: 1.5rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: #77796e;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+}
+
+.page-footer p {
+  margin: 0;
+}
+
+.page-footer span {
+  padding-inline: 0.35rem;
+  color: #a8c17a;
+}
 
 /* =========================
    Accessibility
 ========================= */
 
+.project-card:focus-visible {
+  outline: 3px solid #a8c17a;
+  outline-offset: 4px;
+}
+
 @media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        scroll-behavior: auto !important;
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-    }
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* =========================
+   Responsive Layout
+========================= */
+
+@media (max-width: 600px) {
+  .project-home {
+    width: calc(100% - 2rem);
+    margin-top: 3rem;
+  }
+
+  .page-header {
+    margin-bottom: 2rem;
+  }
+
+  .project-card {
+    min-height: 200px;
+    padding: 1.5rem;
+  }
+
+  .project-description {
+    max-width: 300px;
+  }
 }
